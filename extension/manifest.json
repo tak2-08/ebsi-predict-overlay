@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "EBSi 합격예측 덮어쓰기 (비공식)",
+  "version": "1.4",
+  "description": "EBSi 맞춤대학 진단 목록과 구간 표를 [합격예측] 결과로 바꿔 표시합니다.",
+  "content_scripts": [
+    {
+      "matches": ["https://www.ebsi.co.kr/ebs/uea/ngf/retrievePassList.ebs*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
